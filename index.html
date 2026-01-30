@@ -1,12 +1,72 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Sign-up-Form</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-    
-</body>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caesar+Dressing&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="container">
+      <div class="container-logo">
+        <img class="logo" src="img/odin-lined.png" alt="logo" />
+        <h1>ODIN</h1>
+      </div>
+      <h6>Photo by Halle West on Unsplash</h6>
+    </div>
+    <div class="container-form">
+      <div class="container-form-text">
+        <p>
+          This is not a real online service! You know you need smoething <br> like
+          this in you life to help you realize your deepest dreams. <br />Sing
+          up <span>now</span> to get started.
+        </p>
+        <p>You <span>know</span> you want to</p>
+      </div>
+      <form action="" method="post">
+        <h4>Lest's do this!</h4>
+        <div class="two-col">
+          <div class="flex-row">
+            <label for="first-name">FIRST NAME</label>
+            <input type="text" id="first-name" />
+          </div>
+          <div class="flex-row">
+            <label for="last-name">LAST NAME</label>
+            <input type="text" id="last-name" />
+          </div>
+          <div class="flex-row">
+            <label for="email">EMAIL</label>
+            <input type="email" id="email" />
+          </div>
+        
+        <div class="flex-row">
+          <label for="phone">PHONE NUMBER</label>
+          <input type="number" id="phone" />
+        </div>
+        <div class="flex-row">
+          <label for="pass">PASSWORD</label>
+          <input type="password" id="pass" required minlength="8" />
+        </div>
+        <div class="flex-row">
+          <label for="con-pass">CONFIRM PASSWORD</label>
+          <input type="password" id="con-pass" required minlength="8"/>
+        </div>
+        </div>
+      </form>
+      <div class="container-btn">
+        <button class="btn">Create Account</button>
+        <div>
+          <h5>Already have an account?</h5>
+          <a href="#">Log in</a>
+        </div>
+      </div>
+    </div>
+  </body>
 </html>

@@ -1,4 +1,166 @@
 *{
     margin: 0;
-    background-color: black;
+    font-family: "Roboto", sans-serif;
+  
+    
+}
+body{
+    
+    display: flex;
+}
+
+
+.logo{
+    width: 60px;
+    padding: 10px;
+
+}
+.container{
+    
+    margin-top: 0;
+    background-image: url(img/halie-west-25xggax4bSA-unsplash.jpg);
+    background-size: cover;
+    height: 100vh;
+    width: 600px;
+}
+img{
+    width: 500px;
+    height: max-content;
+}
+.container-logo{
+   
+    background-color: #0c0c0c95 ;
+    width: 600px;
+    margin-top: 150px;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+h6{
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    margin-top: 360px;
+    font-size: 9px;
+    font-weight: 100;
+}
+.container-form{
+    background-color: #FFFFFF;
+    width: calc(100vw - 500px);
+    height: 100vh;
+}
+.container-logo h1{
+   font-family: "Caesar Dressing", system-ui;
+  font-weight: 100;
+  font-style: normal;
+  font-size: 75px;
+}
+.container-form-text{
+    background-color: #f5f3f3 ;
+    font-weight: 600;
+      
+    padding-top: 115px;
+    padding-bottom: 43px;
+    padding-left: 35px;
+    
+}
+.container-form-text p:first-of-type{
+    margin-bottom: 15px;
+}
+span{
+    font-style: italic;
+}
+form{
+    margin-left: 30px;
+    margin-right: 100px;
+}
+
+.container-btn{
+    background-color: #f5f3f3;
+    height:180px ;
+   padding-left: 30px;
+   padding-top: 20px;
+   width: auto;
+   
+
+}
+.btn{
+background-color: #596D48;
+color: white;
+padding: 8px 40px;
+border-radius: 5px;
+border: none;
+cursor: pointer;
+}
+a{
+    text-decoration: none;
+    color: #596D48;
+    font-size: 13px;
+    
+}
+h5{
+    font-size: 13px;
+}
+.container-btn div{
+  margin-top: 20px ;
+    display: flex;
+    gap: 5px;
+}
+
+h4{
+color: rgb(34, 33, 33);
+font-size: 15px;
+margin-top: 10px;
+margin-bottom: 10px;
+}
+label{
+    color: rgb(34, 33, 33);
+    font-size: 10px ;   
+    
+}
+.flex-row{
+    display: flex;
+    flex-direction: column;
+    
+    
+    
+}
+
+.flex-row input{
+    width: 180px;
+
+    
+
+
+}
+.two-col{
+    display: flex;
+   flex-wrap: wrap;
+   column-gap: 50px;
+   row-gap: 15px;
+   margin-bottom: 25px;
+   height: 128px;
+   width: 500px;
+   
+}
+
+input {
+  border: 1px solid #E5E7EB;
+  border-radius: 3px;
+  
+}
+
+input:focus {
+  outline: none;
+  border-color: rgb(0, 26, 255);
+}
+
+input:invalid {
+  border-color: red;
+}
+
+input[type="password"]:valid {
+  border-color: rgb(0, 26, 255);
 }
