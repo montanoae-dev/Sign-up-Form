@@ -73,8 +73,12 @@ span{
     font-style: italic;
 }
 form{
-    margin-left: 30px;
-    margin-right: 100px;
+  
+    
+    padding-left: 30px;
+    padding-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    margin-bottom: 5px;
 }
 
 .container-btn{
@@ -83,6 +87,7 @@ form{
    padding-left: 30px;
    padding-top: 20px;
    width: auto;
+   box-shadow: #596D48;
    
 
 }
@@ -128,20 +133,13 @@ label{
     
 }
 
-.flex-row input{
-    width: 180px;
-
-    
-
-
-}
 .two-col{
     display: flex;
    flex-wrap: wrap;
    column-gap: 50px;
    row-gap: 15px;
-   margin-bottom: 25px;
-   height: 128px;
+   
+  
    width: 500px;
    
 }
@@ -149,12 +147,14 @@ label{
 input {
   border: 1px solid #E5E7EB;
   border-radius: 3px;
+  width: 180px;
   
 }
 
 input:focus {
   outline: none;
   border-color: rgb(0, 26, 255);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
 input:invalid {
